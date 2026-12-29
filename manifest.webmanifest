@@ -1,0 +1,25 @@
+{
+  "name": "船舶辅机",
+  "short_name": "船舶辅机",
+  "description": "船舶辅机全能备考 PWA：400道分章单选、7张核心系统图图鉴、10道简答手写画图板、计时模考与智能间隔复习",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F2F6F9",
+  "theme_color": "#0A2E4D",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
